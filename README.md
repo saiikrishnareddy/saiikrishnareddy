@@ -1,14 +1,10 @@
-I've added Network Engineer throughout your GitHub profile README, including the animated typing banner, professional headline, About Me section, Current Focus, and technical skills.
 
-Here is the updated content for the relevant sections:
-
-Writing
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&width=1000&lines=Cybersecurity+Analyst;SOC+Analyst;Network+Engineer;Penetration+Testing;Bug+Bounty+Hunter;Mobile+Application+Pentester;Threat+Hunter;SIEM+Engineer" />
 
 <h1 align="center">Hi 👋, I'm Sai Krishna Reddy</h1>
 
-<p align="center"> <b>Cybersecurity Analyst | SOC Analyst | Network Engineer | Mobile App Pentester</b> </p>
+<p align="center"> <b>Network Engineer Cybersecurity Analyst | SOC Analyst | Mobile App Pentester</b> </p>
 
 🛡️ About Me
 
